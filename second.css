@@ -1,0 +1,63 @@
+
+
+body{
+
+    border : solid 2px black;
+    max-width: 1200px;
+    margin: auto;
+    height: 700px;
+
+
+}
+
+/* h1 {
+
+    border: solid 2px black;
+}
+
+
+
+
+
+/* #box {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    border: solid 2px red;
+    width: 10vw;
+    margin: auto;
+
+} */ 
+
+.box{
+
+    background-color: bisque;
+    border: solid 1px black;
+    height: 200px;
+}
+
+.container {
+
+    display : grid;
+    gap: 10px;
+    grid-template-columns: 20% , 1fr , 20% ; 
+    grid-template-columns: ;
+
+}
+
+.menu, .logo , .cart {
+
+    border: solid 1px black;
+}
+
+.navbar {
+
+    height: 80px;
+    background-color: whitesmoke;
+    display: grid;
+    grid-template-columns: 20% 1fr 20% ;
+
+    
+}

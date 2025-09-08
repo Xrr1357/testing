@@ -1,0 +1,158 @@
+.box {
+
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border : solid 1px black;
+    position: relative;
+    top: 40vh;
+    left: 40vw;
+    transition : all 0.2s linear ;
+    box-shadow: 2px 2px 5px ;
+    animation: Name 4s infinite backwards , 
+                eddy 3s infinite;
+
+
+    
+}
+
+@keyframes Name {
+
+    0%, 100% {
+            background-color : aqua;
+            transform: translate(100px,0px);
+    }
+
+    33% {   
+
+        background-color : red;
+        transform: translate(100px,100px);
+    }
+
+    66% {
+
+        background-color : green;
+        transform: translate(0px,100px);
+        rotate: 45deg;
+    }
+
+}
+
+
+.box:hover{
+
+
+    background-color: darkmagenta !important; 
+    transform: rotate(45deg);
+    animation : fadein 3s ease infinite backwards; 
+
+    
+
+
+}
+
+.box:active{
+    background-color: black !important;
+}
+.navbar__list {
+
+    display: flex;
+    justify-content: center;
+
+}
+.navbar__item {
+    list-style-type: none;
+    transition: all 0.3s ease-out;
+
+}
+
+.navbr__item:hover{
+    transform: translateY(10px);
+}
+
+.navbar__link {
+    display: inline-block;
+    text-decoration: none;
+    padding: 20px 30px ;
+    margin: 0 1px;
+    border: solid 2px green;
+    background-color: bisque;
+    transition: all 0.2s ease-in ;
+    position : relative ;
+
+    
+}
+
+.navbar__link:hover{
+    background-color: aqua;
+    color: white;
+    transform: translateY(-10px);
+}
+
+
+.navbar__link:active{
+
+    background-color: darkcyan;
+}
+.facebook {border : solid 2px red;
+display: inline-block;
+padding: 10px 20px ;
+background-color: yellow;
+text-decoration: none;
+transition: transform 0.2s ease;}
+
+.facebook:hover{
+    transform : translateY(-5px);
+}
+
+
+
+.support{
+
+    border : solid 1px ;
+    padding: 1rem;
+    margin-top: 3rem;
+    position: relative;
+    width: max-content;
+    box-shadow: 4px 4px ;
+    border-radius: 10px;
+    
+}
+
+.support::after {
+    content: '';
+    position: absolute;
+    width: 10px;
+    height: 100%;
+    background-color: red;
+    bottom: 0;
+    left: 0;
+    transition: all  200ms ease;
+    z-index: -1000;
+    border-bottom-left-radius: 10px;
+    border-top-left-radius: 10px ;
+
+}
+
+
+.support:hover::after{
+
+    width: 100%;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+}
+.support:active::after{
+
+    background-color: darkred;
+}
+
+.support:hover {
+
+    color : white ; 
+    border: solid 1px black;
+    box-shadow: 4px 4px;
+}
+
